@@ -1,0 +1,6 @@
+id,latitude,longitude,area_name,issue_type,severity,date,time,population_density,temperature,rainfall
+1,19.0760,72.8777,Dharavi,Overflowing bin,High,2023-10-01,10:00,8000,32,0
+2,19.0850,72.8770,Dharavi,Clogged drain,Medium,2023-10-02,11:30,8000,31,0
+3,19.0900,72.8800,Dharavi,Open dumping,Low,2023-10-03,09:15,8000,30,1
+4,19.0950,72.8850,Dharavi,Foul smell,High,2023-10-04,14:45,8000,33,0
+5,19.1000,72.8900,Dharavi,Broken bin,Medium,2023-10-05,16:20,8000,29,2

@@ -1,0 +1,10 @@
+streamlit
+folium
+streamlit-folium
+pandas
+datetime
+numpy
+scikit-learn
+requests
+matplotlib
+seaborn

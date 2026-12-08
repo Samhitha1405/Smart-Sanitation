@@ -1,0 +1,17 @@
+{
+  "user": {
+    "password": "user123",
+    "role": "user",
+    "name": "Regular User"
+  },
+  "officer": {
+    "password": "officer123",
+    "role": "officer",
+    "name": "Municipal Officer"
+  },
+  "admin": {
+    "password": "admin123",
+    "role": "officer",
+    "name": "Administrator"
+  }
+}
